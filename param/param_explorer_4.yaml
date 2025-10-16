@@ -1,0 +1,19 @@
+# Position controller parameters
+CtrlOmega_xy: 0.18
+CtrlOmega_z: 0.35
+CtrlZita_xy: 0.25
+CtrlZita_z: 0.30
+PosErrorAccumulatedLimit_xyz: 0.5
+Pos_ki_xy: 0.0015
+Pos_ki_z: 0.0035
+
+# Yaw controller parameters
+k_p_yaw_: 0.18
+k_I_yaw_: 0.0018
+yawErrorAccumLim_: 0.15
+
+# Flight parameters
+thrust_: 150.0
+max_angle_: 5
+max_yaw_rate_: 8
+pitch_trim: 0.0

@@ -1,0 +1,16 @@
+CtrlOmega_xy: 2.0
+CtrlOmega_z: 0.8 # Lower vertical natural frequency
+CtrlZita_xy: 1.0
+CtrlZita_z: 1.8 # Higher damping for Z-axis
+PosErrorAccumulatedLimit_xyz: 10
+Pos_ki_xy: 0.01 # Minimal integral gain for XY
+Pos_ki_z: 0.0005 # Ultra-low Z integral gain
+
+k_p_yaw_: 2.0 # Increased from 2.0 to 5.0 for stronger yaw attitude correction
+k_I_yaw_: 0.02
+yawErrorAccumLim_: 1.57
+# ADJUSTED: Increased significantly for 160kg drone. Tune this value.
+thrust_: 20.0 # Start with this value, then increase/decrease slowly.
+max_angle_: 45
+max_yaw_rate_: 90
+
